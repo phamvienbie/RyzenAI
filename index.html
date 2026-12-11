@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thuyết trình: Chủ nghĩa Mác - Lênin (20 Slides)</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="top-progress-track" aria-hidden="true">
+    <div class="top-progress-fill" id="progressFill"></div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true" title="Biểu tượng Búa Liềm">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13.6 4.2a7.2 7.2 0 0 1 2.7 13.7l1.8 1.8-1.5 1.5-1.8-1.8a7.2 7.2 0 0 1-8.7-1.6l1.7-1.7a4.9 4.9 0 0 0 6.5.4L8.2 10.4l-1.9 1.9-2.2-2.2 3.8-3.8 2.2 2.2-1.1 1.1 6 6a4.9 4.9 0 0 0-1.4-9.1V4.2z"/>
+          </svg>
+        </div>
+        <span class="brand-title">Chủ nghĩa Mác - Lênin</span>
+        <span class="brand-subtitle">Chuyên đề Lý luận Chính trị • 20 Slides</span>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="timer-pill" id="timerBtn" title="Bấm để chạy/tạm dừng, nhấn đúp để đặt lại">
+          <span class="timer-dot"></span>
+          <span id="timerDisplay">00:00</span>
+        </button>
+
+        <button class="icon-btn" id="notesBtn" title="Ghi chú diễn giả (Phím N)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          <span class="btn-label-hide-sm">Ghi chú</span>
+        </button>
+
+        <button class="icon-btn" id="overviewBtn" title="Xem toàn bộ slide (Phím G)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="14" y="14" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+          </svg>
+          <span class="btn-label-hide-sm">Mục lục</span>
+        </button>
+
+        <button class="icon-btn" id="fullscreenBtn" title="Toàn màn hình (Phím F)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <polyline points="9 21 3 21 3 15"></polyline>
+            <line x1="21" y1="3" x2="14" y2="10"></line>
+            <line x1="3" y1="21" x2="10" y2="14"></line>
+          </svg>
+          <span class="btn-label-hide-sm">Toàn màn hình</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Slide Deck -->
+    <main class="stage-wrapper">
+      <div class="slide-deck" id="slideDeck">
+        <div class="slides-viewport" id="slidesViewport">
+
+          <!-- SLIDE 01: COVER -->
+          <section class="slide slide-cover active"
+            data-title="Trang bìa: Chủ nghĩa Mác - Lênin"
+            data-kicker="Mở đầu"
+            data-notes="Chào mừng thầy/cô và các bạn đến với bài thuyết trình chuyên đề Chủ nghĩa Mác - Lênin (20 slides). Mở đầu với biểu tượng Cờ Đảng và Cờ Tổ quốc thể hiện sự thống nhất giữa lý luận khoa học cách mạng và thực tiễn xây dựng CNXH ở Việt Nam.">
+            <div class="cover-layout">
+              <div>
+                <div class="flags-banner">
+                  <span class="flag-chip">
+                    <svg class="flag-svg" viewBox="0 0 30 20" aria-label="Cờ Đảng Cộng sản Việt Nam">
+                      <rect width="30" height="20" fill="#DA251D" />
+                      <g fill="#FACC15" transform="translate(15,10) scale(0.55) translate(-12,-12)">
+                        <path d="M13.6 3.5a7.6 7.6 0 0 1 3 14.4l2.1 2.1-1.7 1.7-2.1-2.1a7.6 7.6 0 0 1-9.3-1.8l1.9-1.9a5.2 5.2 0 0 0 6.8.5L7.8 9.9 5.9 11.8 3.6 9.5l4-4 2.3 2.3-1.1 1.1 6.4 6.4a5.2 5.2 0 0 0-1.6-9.5V3.5z"/>
+                      </g>
+                    </svg>
+                    Cờ Đảng CSVN
+                  </span>
+
+                  <span class="flag-chip">
+                    <svg class="flag-svg" viewBox="0 0 30 20" aria-label="Cờ Tổ quốc Việt Nam">
+                      <rect width="30" height="20" fill="#DA251D" />
+                      <polygon fill="#FACC15" points="15,4 16.76,9.41 22.45,9.41 17.85,12.76 19.61,18.17 15,14.82 10.39,18.17 12.15,12.76 7.55,9.41 13.24,9.41" />
+                    </svg>
+                    Cờ Tổ quốc
+                  </span>
+                </div>
+
+                <div class="cover-pill">★ Chuyên đề Lý luận Chính trị • Kiên định &amp; Đổi mới</div>
+                <h1 class="cover-title">
+                  Chủ nghĩa Mác - Lênin <br />
+                  <span class="serif-accent">&amp; Con đường XHCN</span>
+                </h1>
+                <p class="cover-desc">
+                  Hệ thống quan điểm khoa học và cách mạng về sự nghiệp giải phóng giai cấp công nhân,
+                  nhân dân lao động và con người; là kim chỉ nam cho sự nghiệp xây dựng chủ nghĩa xã hội tại Việt Nam.
+                </p>
+
+                <div class="cover-pillars">
+                  <div class="cover-pillar">
+                    <div class="cover-pillar-num">01 / TRIẾT HỌC</div>
+                    <h3>Thế giới quan khoa học</h3>
+                    <p>Duy vật biện chứng &amp; duy vật lịch sử.</p>
+                  </div>
+                  <div class="cover-pillar">
+                    <div class="cover-pillar-num">02 / KINH TẾ CHÍNH TRỊ</div>
+                    <h3>Quy luật kinh tế</h3>
+                    <p>Giá trị thặng dư &amp; độc quyền.</p>
+                  </div>
+                  <div class="cover-pillar">
+                    <div class="cover-pillar-num">03 / CNXH KHOA HỌC</div>
+                    <h3>Lý tưởng nhân văn</h3>
+                    <p>Sứ mệnh GCCN &amp; thực tiễn Việt Nam.</p>
+                  </div>
+                </div>
+
+                <div class="cover-cta-row">
+                  <button class="btn-gold" data-goto="1">
+                    Bắt đầu thuyết trình
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </button>
+                  <span class="shortcut-hint">
+                    Phím <kbd>←</kbd> <kbd>→</kbd> chuyển trang • <kbd>N</kbd> ghi chú • <kbd>G</kbd> mục lục
+                  </span>
+                </div>
+              </div>
+
+              <div class="visual-frame visual-frame-dark">
+                <img src="./hero-banners.jpg" alt="Minh họa Cờ Đảng và Cờ Tổ quốc tung bay trong nắng sớm" />
+                <div class="visual-caption">
+                  ★ Nền tảng tư tưởng — Kim chỉ nam cho hành động cách mạng
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 02: HISTORICAL CONTEXT (NEW) -->
+          <section class="slide"
+            data-title="Bối cảnh lịch sử ra đời (Thế kỷ XIX)"
+            data-kicker="Khái quát lịch sử"
+            data-notes="Làm rõ rằng Chủ nghĩa Mác ra đời như một tất yếu lịch sử của châu Âu giữa thế kỷ XIX: lực lượng sản xuất phát triển mạnh mẽ nhờ Cách mạng công nghiệp, nhưng mâu thuẫn xã hội ngày càng gay gắt.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Khái quát lịch sử</span>
+              <span class="slide-index-badge">02 / 20</span>
+            </div>
+            <h2 class="slide-title">Bối cảnh lịch sử ra đời Chủ nghĩa Mác</h2>
+            <p class="slide-lead">
+              Những năm 40 của thế kỷ XIX, phương thức sản xuất tư bản chủ nghĩa phát triển mạnh tại Tây Âu, làm bộc lộ sâu sắc những mâu thuẫn kinh tế - xã hội.
+            </p>
+
+            <div class="grid-3">
+              <div class="card card-white card-accent-top">
+                <span class="card-tag tag-red">Điều kiện Kinh tế - Xã hội</span>
+                <h3>Cách mạng Công nghiệp</h3>
+                <ul class="clean-list">
+                  <li>Đại công nghiệp cơ khí thay thế công trường thủ công, năng suất tăng vượt bậc.</li>
+                  <li>Phân hóa giàu nghèo sâu sắc giữa giai cấp tư sản và giai cấp công nhân.</li>
+                </ul>
+              </div>
+
+              <div class="card card-white card-gold-top">
+                <span class="card-tag tag-gold">Thực tiễn Đấu tranh</span>
+                <h3>Phong trào Công nhân</h3>
+                <ul class="clean-list">
+                  <li>Khởi nghĩa thợ dệt Lyon (Pháp, 1831–1834), phong trào Hiến chương (Anh), thợ dệt Silesia (Đức, 1844).</li>
+                  <li>Đòi hỏi cấp bách phải có một lý luận khoa học soi đường.</li>
+                </ul>
+              </div>
+
+              <div class="card card-white card-accent-top">
+                <span class="card-tag tag-slate">Tiền đề Khoa học Tự nhiên</span>
+                <h3>Ba phát minh vĩ đại</h3>
+                <ul class="clean-list">
+                  <li>Định luật bảo toàn &amp; chuyển hóa năng lượng.</li>
+                  <li>Học thuyết Tế bào (Schleiden &amp; Schwann).</li>
+                  <li>Thuyết Tiến hóa của Charles Darwin.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="source-strip">
+              <span class="source-strip-label">★ Bước ngoặt lịch sử:</span>
+              <div class="source-chips">
+                <span class="chip">Tuyên ngôn của Đảng Cộng sản (2/1848) đánh dấu sự ra đời chính thức của Chủ nghĩa Mác</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 03: FOUNDERS & 3 SOURCES -->
+          <section class="slide"
+            data-title="Các nhà sáng lập &amp; Nguồn gốc lý luận"
+            data-kicker="Khái quát lịch sử"
+            data-notes="Giới thiệu 3 nhà sáng lập vĩ đại và 3 nguồn gốc lý luận trực tiếp mà Marx và Engels đã kế thừa có phê phán, cải biến về chất.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Khái quát lịch sử</span>
+              <span class="slide-index-badge">03 / 20</span>
+            </div>
+            <h2 class="slide-title">Các nhà sáng lập &amp; Nguồn gốc lý luận</h2>
+            <p class="slide-lead">
+              Chủ nghĩa Mác - Lênin là sự kế thừa tinh hoa trí tuệ nhân loại và phát triển sáng tạo qua các giai đoạn lịch sử.
+            </p>
+
+            <div class="grid-3">
+              <article class="card card-white card-accent-top">
+                <div class="founder-header">
+                  <div class="founder-avatar">KM</div>
+                  <div>
+                    <h3 style="margin-bottom:2px;">Karl Marx</h3>
+                    <div class="founder-years">1818 – 1883 • Đức</div>
+                  </div>
+                </div>
+                <p>
+                  Đặt nền móng cho chủ nghĩa duy vật lịch sử và học thuyết giá trị thặng dư qua kiệt tác <em>Bộ Tư bản</em>.
+                </p>
+              </article>
+
+              <article class="card card-white card-gold-top">
+                <div class="founder-header">
+                  <div class="founder-avatar gold">FE</div>
+                  <div>
+                    <h3 style="margin-bottom:2px;">Friedrich Engels</h3>
+                    <div class="founder-years">1820 – 1895 • Đức</div>
+                  </div>
+                </div>
+                <p>
+                  Người đồng chí thân thiết của Marx; đồng tác giả <em>Tuyên ngôn của Đảng Cộng sản</em>, hệ thống hóa phép biện chứng tự nhiên.
+                </p>
+              </article>
+
+              <article class="card card-white card-accent-top">
+                <div class="founder-header">
+                  <div class="founder-avatar">VL</div>
+                  <div>
+                    <h3 style="margin-bottom:2px;">V.I. Lênin</h3>
+                    <div class="founder-years">1870 – 1924 • Nga</div>
+                  </div>
+                </div>
+                <p>
+                  Bảo vệ, phát triển chủ nghĩa Mác trong giai đoạn đế quốc chủ nghĩa; lãnh đạo thành công Cách mạng Tháng Mười Nga (1917).
+                </p>
+              </article>
+            </div>
+
+            <div class="source-strip">
+              <span class="source-strip-label">★ 3 Nguồn gốc lý luận trực tiếp:</span>
+              <div class="source-chips">
+                <span class="chip">Triết học cổ điển Đức (Hegel, Feuerbach)</span>
+                <span class="chip">Kinh tế chính trị cổ điển Anh (A. Smith, D. Ricardo)</span>
+                <span class="chip">CNXH không tưởng Pháp (Saint-Simon, Fourier)</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 04: STRUCTURE OVERVIEW -->
+          <section class="slide"
+            data-title="Ba bộ phận cấu thành thống nhất"
+            data-kicker="Cấu trúc hệ thống"
+            data-notes="Bấm trực tiếp vào từng thẻ để nhảy nhanh tới phần trình bày tương ứng: Triết học (Slide 05), Kinh tế chính trị (Slide 10), Chủ nghĩa xã hội khoa học (Slide 15).">
+            <div class="slide-meta">
+              <span class="slide-kicker">Cấu trúc hệ thống</span>
+              <span class="slide-index-badge">04 / 20</span>
+            </div>
+            <h2 class="slide-title">Ba bộ phận cấu thành thống nhất</h2>
+            <p class="slide-lead">
+              Mỗi bộ phận giải quyết một phương diện của thế giới hiện thực, liên kết thành chỉnh thể khoa học chặt chẽ. (Nhấn vào thẻ để nhảy tới phần đó)
+            </p>
+
+            <div class="grid-3">
+              <article class="card card-white card-accent-top card-clickable" data-goto="4">
+                <span class="card-tag tag-red">Phần I • Slide 05–09</span>
+                <h3>Triết học Mác - Lênin</h3>
+                <ul class="clean-list">
+                  <li>Nghiên cứu những quy luật vận động chung nhất của tự nhiên, xã hội và tư duy.</li>
+                  <li>Cung cấp thế giới quan duy vật và phương pháp luận biện chứng.</li>
+                </ul>
+              </article>
+
+              <article class="card card-white card-gold-top card-clickable" data-goto="9">
+                <span class="card-tag tag-gold">Phần II • Slide 10–14</span>
+                <h3>Kinh tế chính trị Mác - Lênin</h3>
+                <ul class="clean-list">
+                  <li>Khám phá quy luật kinh tế chi phối sản xuất, phân phối, trao đổi.</li>
+                  <li>Giải mã bản chất giá trị thặng dư và chủ nghĩa tư bản độc quyền.</li>
+                </ul>
+              </article>
+
+              <article class="card card-white card-accent-top card-clickable" data-goto="14">
+                <span class="card-tag tag-slate">Phần III • Slide 15–17</span>
+                <h3>Chủ nghĩa xã hội khoa học</h3>
+                <ul class="clean-list">
+                  <li>Luận giải quy luật chuyển biến từ CNTB lên CNXH và CNCS.</li>
+                  <li>Xác định sứ mệnh lịch sử của giai cấp công nhân hiện đại.</li>
+                </ul>
+              </article>
+            </div>
+
+            <div class="quote-box" style="margin-top: 20px;">
+              “Các nhà triết học đã chỉ giải thích thế giới bằng nhiều cách khác nhau, song vấn đề là cải tạo thế giới.”
+              <span class="quote-author">— Karl Marx, Luận cương về Feuerbach (1845)</span>
+            </div>
+          </section>
+
+          <!-- SLIDE 05: PHILOSOPHY - BASIC QUESTION (MATTER & CONSCIOUSNESS) -->
+          <section class="slide"
+            data-title="Phần I: Vật chất &amp; Ý thức"
+            data-kicker="Triết học Mác - Lênin"
+            data-notes="Trình bày vấn đề cơ bản của triết học (2 mặt) và mối quan hệ biện chứng giữa Vật chất và Ý thức — cơ sở để rút ra nguyên tắc khách quan trong nhận thức và hành động.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần I • Triết học Mác - Lênin</span>
+              <span class="slide-index-badge">05 / 20</span>
+            </div>
+            <h2 class="slide-title">Vật chất, Ý thức &amp; Mối quan hệ biện chứng</h2>
+            <p class="slide-lead">
+              Trả lời hai mặt vấn đề cơ bản của triết học trên lập trường duy vật triệt để và biện chứng khoa học.
+            </p>
+
+            <div class="grid-2">
+              <div class="card card-white card-accent-top">
+                <span class="card-tag tag-red">Tính thứ nhất</span>
+                <h3>Vật chất quyết định Ý thức</h3>
+                <ul class="clean-list">
+                  <li><strong>Định nghĩa vật chất (Lênin):</strong> Thực tại khách quan được đem lại cho con người trong cảm giác, tồn tại không lệ thuộc vào cảm giác.</li>
+                  <li>Vật chất quyết định nguồn gốc, nội dung, bản chất và sự vận động của ý thức.</li>
+                </ul>
+              </div>
+
+              <div class="card card-white card-gold-top">
+                <span class="card-tag tag-gold">Tính năng động sáng tạo</span>
+                <h3>Ý thức tác động trở lại Vật chất</h3>
+                <ul class="clean-list">
+                  <li>Ý thức có tính độc lập tương đối, chỉ đạo hoạt động thực tiễn của con người.</li>
+                  <li>Ý thức đúng đắn thúc đẩy thực tại phát triển; ý thức sai lầm sẽ kìm hãm tiến bộ.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="source-strip">
+              <span class="source-strip-label">★ Ý nghĩa phương pháp luận:</span>
+              <div class="source-chips">
+                <span class="chip">Tôn trọng quy luật khách quan</span>
+                <span class="chip">Phát huy tính năng động chủ quan</span>
+                <span class="chip">Chống bệnh chủ quan duy ý chí &amp; thụ động</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 06: PHILOSOPHY - 2 PRINCIPLES & 6 CATEGORIES (NEW) -->
+          <section class="slide"
+            data-title="Phần I: Hai nguyên lý &amp; Cặp phạm trù"
+            data-kicker="Triết học Mác - Lênin"
+            data-notes="Sử dụng 2 tab để chuyển đổi gọn gàng giữa Hai nguyên lý cơ bản và Sáu cặp phạm trù của phép biện chứng duy vật.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần I • Triết học Mác - Lênin</span>
+              <span class="slide-index-badge">06 / 20</span>
+            </div>
+            <h2 class="slide-title">Hai nguyên lý &amp; Các cặp phạm trù cơ bản</h2>
+            <p class="slide-lead">
+              Những mối liên hệ phổ biến nhất cấu thành bức tranh vận động toàn diện của thế giới khách quan.
+            </p>
+
+            <div class="tabs-bar" role="tablist">
+              <button class="tab-btn active" data-tab="tab-principles">1. Hai nguyên lý nền tảng</button>
+              <button class="tab-btn" data-tab="tab-categories">2. Sáu cặp phạm trù cơ bản</button>
+            </div>
+
+            <div class="tab-panel active" id="tab-principles">
+              <div class="grid-2">
+                <div class="card card-white card-accent-top">
+                  <span class="card-tag tag-red">Nguyên lý 1</span>
+                  <h3>Mối liên hệ phổ biến</h3>
+                  <p>
+                    Mọi sự vật, hiện tượng luôn tồn tại trong sự ràng buộc, tác động qua lại và chuyển hóa lẫn nhau. Đòi hỏi trong nhận thức phải có <strong>quan điểm toàn diện</strong> và <strong>lịch sử - cụ thể</strong>.
+                  </p>
+                </div>
+                <div class="card card-white card-gold-top">
+                  <span class="card-tag tag-gold">Nguyên lý 2</span>
+                  <h3>Sự phát triển</h3>
+                  <p>
+                    Phát triển là khuynh hướng vận động đi lên từ thấp đến cao, từ đơn giản đến phức tạp. Đòi hỏi <strong>quan điểm phát triển</strong>, biết phát hiện và ủng hộ cái mới hợp quy luật.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="tab-categories">
+              <div class="grid-3">
+                <div class="card card-white card-accent-top">
+                  <h3>Cái chung &amp; Cái riêng</h3>
+                  <p>Cái chung tồn tại trong cái riêng; vận dụng cái chung cần cá biệt hóa phù hợp từng hoàn cảnh.</p>
+                </div>
+                <div class="card card-white card-gold-top">
+                  <h3>Nguyên nhân &amp; Kết quả</h3>
+                  <p>Mọi kết quả đều có nguyên nhân; một nguyên nhân có thể sinh nhiều kết quả tùy điều kiện.</p>
+                </div>
+                <div class="card card-white card-accent-top">
+                  <h3>Tất nhiên &amp; Ngẫu nhiên</h3>
+                  <p>Tất nhiên vạch đường đi qua vô số ngẫu nhiên; hoạt động thực tiễn phải dựa vào cái tất nhiên.</p>
+                </div>
+                <div class="card card-white card-gold-top">
+                  <h3>Nội dung &amp; Hình thức</h3>
+                  <p>Nội dung quyết định hình thức; hình thức phù hợp thúc đẩy nội dung phát triển.</p>
+                </div>
+                <div class="card card-white card-accent-top">
+                  <h3>Bản chất &amp; Hiện tượng</h3>
+                  <p>Bản chất bộc lộ qua hiện tượng; không đánh giá vội sự vật chỉ qua vẻ bề ngoài.</p>
+                </div>
+                <div class="card card-white card-gold-top">
+                  <h3>Khả năng &amp; Hiện thực</h3>
+                  <p>Khả năng chuyển hóa thành hiện thực khi hội tụ đủ điều kiện khách quan và chủ quan.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 07: PHILOSOPHY - 3 BASIC LAWS -->
+          <section class="slide"
+            data-title="Phần I: Ba quy luật cơ bản của Phép biện chứng"
+            data-kicker="Triết học Mác - Lênin"
+            data-notes="Làm rõ chức năng riêng của từng quy luật: Lượng–Chất chỉ cách thức; Mâu thuẫn chỉ nguồn gốc động lực (hạt nhân của phép biện chứng); Phủ định của phủ định chỉ khuynh hướng xoáy ốc.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần I • Triết học Mác - Lênin</span>
+              <span class="slide-index-badge">07 / 20</span>
+            </div>
+            <h2 class="slide-title">Ba quy luật cơ bản của Phép biện chứng</h2>
+            <p class="slide-lead">
+              Giải thích cách thức, nguồn gốc động lực và khuynh hướng vận động, phát triển của mọi sự vật và hiện tượng.
+            </p>
+
+            <div class="grid-3">
+              <div class="card card-white card-gold-top">
+                <span class="card-tag tag-gold">Cách thức phát triển</span>
+                <h3>1. Lượng – Chất</h3>
+                <ul class="clean-list">
+                  <li>Tích lũy về lượng đạt tới <strong>điểm nút</strong> sẽ dẫn đến <strong>bước nhảy</strong> thay đổi về chất.</li>
+                  <li>Chất mới ra đời mở đường cho lượng mới biến đổi.</li>
+                  <li><em>Bài học:</em> Chống nóng vội (tả khuynh) và bảo thủ trì trệ (hữu khuynh).</li>
+                </ul>
+              </div>
+
+              <div class="card card-white card-accent-top">
+                <span class="card-tag tag-red">Nguồn gốc &amp; Động lực</span>
+                <h3>2. Mâu thuẫn (Hạt nhân)</h3>
+                <ul class="clean-list">
+                  <li>Sự thống nhất và đấu tranh giữa các mặt đối lập bên trong sự vật.</li>
+                  <li>Là động lực tự thân thúc đẩy sự vật vận động, chuyển hóa.</li>
+                  <li><em>Bài học:</em> Tôn trọng mâu thuẫn khách quan và giải quyết bằng đấu tranh phù hợp.</li>
+                </ul>
+              </div>
+
+              <div class="card card-white card-gold-top">
+                <span class="card-tag tag-slate">Khuynh hướng đi lên</span>
+                <h3>3. Phủ định của phủ định</h3>
+                <ul class="clean-list">
+                  <li>Phát triển theo hình <strong>đường xoáy ốc</strong>, không phải đường thẳng hay vòng tròn khép kín.</li>
+                  <li><strong>Phủ định biện chứng:</strong> Kế thừa có chọn lọc những hạt nhân hợp lý của cái cũ.</li>
+                  <li><em>Bài học:</em> Trân trọng truyền thống và tiếp thu tinh hoa mới.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 08: PHILOSOPHY - EPISTEMOLOGY & PRAXIS (NEW + ILLUSTRATION) -->
+          <section class="slide"
+            data-title="Phần I: Lý luận nhận thức &amp; Vai trò Thực tiễn"
+            data-kicker="Triết học Mác - Lênin"
+            data-notes="Nhấn mạnh luận điểm nổi tiếng của Lênin về con đường biện chứng của nhận thức chân lý, kết hợp minh họa đường xoáy ốc biện chứng.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần I • Triết học Mác - Lênin</span>
+              <span class="slide-index-badge">08 / 20</span>
+            </div>
+            <h2 class="slide-title">Lý luận nhận thức &amp; Vai trò Thực tiễn</h2>
+            <p class="slide-lead">
+              “Từ trực quan sinh động đến tư duy trừu tượng, và từ tư duy trừu tượng đến thực tiễn — đó là con đường biện chứng của sự nhận thức chân lý.” (V.I. Lênin)
+            </p>
+
+            <div class="split-media">
+              <div style="display:flex; flex-direction:column; gap:12px;">
+                <div class="cognition-steps">
+                  <div class="card card-white card-accent-top" style="padding:14px;">
+                    <div style="font-weight:700; color:var(--accent-red-deep); margin-bottom:5px;">
+                      <span class="step-num">1</span>Cảm tính
+                    </div>
+                    <p style="font-size:12.8px;">Cảm giác, tri giác, biểu tượng phản ánh trực tiếp vẻ bề ngoài sự vật.</p>
+                  </div>
+
+                  <div class="card card-white card-gold-top" style="padding:14px;">
+                    <div style="font-weight:700; color:var(--accent-red-deep); margin-bottom:5px;">
+                      <span class="step-num">2</span>Lý tính
+                    </div>
+                    <p style="font-size:12.8px;">Khái niệm, phán đoán, suy lý nắm bắt bản chất, quy luật bên trong.</p>
+                  </div>
+
+                  <div class="card card-white card-accent-top" style="padding:14px;">
+                    <div style="font-weight:700; color:var(--accent-red-deep); margin-bottom:5px;">
+                      <span class="step-num">3</span>Thực tiễn
+                    </div>
+                    <p style="font-size:12.8px;">Kiểm nghiệm chân lý và cải tạo hiện thực ở trình độ cao hơn.</p>
+                  </div>
+                </div>
+
+                <div class="card card-white card-gold-top">
+                  <span class="card-tag tag-red">4 Vai trò của Thực tiễn</span>
+                  <h3>Thực tiễn là cơ sở, động lực, mục đích &amp; tiêu chuẩn chân lý</h3>
+                  <p>
+                    Hoạt động sản xuất vật chất, chính trị - xã hội và thực nghiệm khoa học là thước đo khách quan nhất kiểm chứng mọi lý thuyết.
+                  </p>
+                </div>
+              </div>
+
+              <div class="visual-frame" style="display:flex; flex-direction:column;">
+                <img src="./dialectics-praxis.jpg" alt="Minh họa đường xoáy ốc phát triển, sách lý luận và compa đo đạc thực tiễn" style="flex:1; min-height:210px;" />
+                <div class="visual-caption">
+                  ★ Lý luận gắn liền Thực tiễn — Vòng xoáy phát triển tri thức
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 09: PHILOSOPHY - HISTORICAL MATERIALISM -->
+          <section class="slide"
+            data-title="Phần I: Chủ nghĩa duy vật lịch sử"
+            data-kicker="Triết học Mác - Lênin"
+            data-notes="Phát kiến vĩ đại đầu tiên của Marx: vận dụng chủ nghĩa duy vật vào lịch sử xã hội, chỉ ra quy luật QHSX phù hợp LLSX và CSHT quyết định KTTT.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần I • Triết học Mác - Lênin</span>
+              <span class="slide-index-badge">09 / 20</span>
+            </div>
+            <h2 class="slide-title">Chủ nghĩa duy vật lịch sử</h2>
+            <p class="slide-lead">
+              Sản xuất vật chất là cơ sở tồn tại của xã hội loài người; lịch sử phát triển qua các hình thái kinh tế - xã hội là quá trình lịch sử - tự nhiên.
+            </p>
+
+            <div class="flow-stack">
+              <div class="flow-pair">
+                <div class="card card-white card-accent-top">
+                  <span class="card-tag tag-red">Nội dung vật chất</span>
+                  <h3>Lực lượng sản xuất (LLSX)</h3>
+                  <p>Người lao động (kỹ năng, tri thức) kết hợp Tư liệu sản xuất. Là yếu tố năng động, cách mạng nhất.</p>
+                </div>
+
+                <div class="flow-connector">
+                  <span>Quyết định</span>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M7 16l-4-4 4-4"></path>
+                    <path d="M17 8l4 4-4 4"></path>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                  </svg>
+                  <span>Tác động lại</span>
+                </div>
+
+                <div class="card card-white card-gold-top">
+                  <span class="card-tag tag-gold">Hình thức xã hội</span>
+                  <h3>Quan hệ sản xuất (QHSX)</h3>
+                  <p>Quan hệ sở hữu TLSX, tổ chức quản lý và phân phối sản phẩm. Phải phù hợp trình độ LLSX.</p>
+                </div>
+              </div>
+
+              <div class="flow-pair">
+                <div class="card card-white card-gold-top">
+                  <span class="card-tag tag-gold">Nền tảng kinh tế</span>
+                  <h3>Cơ sở hạ tầng (CSHT)</h3>
+                  <p>Toàn bộ các quan hệ sản xuất hợp thành cơ cấu kinh tế của một xã hội nhất định.</p>
+                </div>
+
+                <div class="flow-connector">
+                  <span>Quyết định</span>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M7 16l-4-4 4-4"></path>
+                    <path d="M17 8l4 4-4 4"></path>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                  </svg>
+                  <span>Độc lập tương đối</span>
+                </div>
+
+                <div class="card card-white card-accent-top">
+                  <span class="card-tag tag-slate">Đời sống tinh thần - chính trị</span>
+                  <h3>Kiến trúc thượng tầng (KTTT)</h3>
+                  <p>Hệ thống quan điểm (chính trị, pháp quyền, đạo đức...) và thiết chế tương ứng như Nhà nước, chính đảng.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 10: POLITICAL ECONOMY - COMMODITY, LABOR & MONEY -->
+          <section class="slide"
+            data-title="Phần II: Hàng hóa, Lao động &amp; Tiền tệ"
+            data-kicker="Kinh tế chính trị Mác - Lênin"
+            data-notes="Giải thích tế bào kinh tế sơ đẳng nhất là Hàng hóa, tính hai mặt của lao động sản xuất hàng hóa và nguồn gốc, chức năng của tiền tệ.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần II • Kinh tế chính trị Mác - Lênin</span>
+              <span class="slide-index-badge">10 / 20</span>
+            </div>
+            <h2 class="slide-title">Hàng hóa, Lao động &amp; Tiền tệ</h2>
+            <p class="slide-lead">
+              Hàng hóa là sản phẩm của lao động, thỏa mãn nhu cầu con người thông qua trao đổi, mua bán trên thị trường.
+            </p>
+
+            <div class="split-media">
+              <div style="display:flex; flex-direction:column; gap:13px;">
+                <div class="card card-white card-accent-top">
+                  <span class="card-tag tag-red">Hai thuộc tính &amp; Tính hai mặt lao động</span>
+                  <h3>Giá trị sử dụng vs. Giá trị</h3>
+                  <ul class="clean-list">
+                    <li><strong>Giá trị sử dụng:</strong> Công dụng của vật phẩm — do <em>lao động cụ thể</em> tạo ra.</li>
+                    <li><strong>Giá trị:</strong> Lao động xã hội kết tinh trong hàng hóa — do <em>lao động trừu tượng</em> tạo ra.</li>
+                  </ul>
+                </div>
+
+                <div class="card card-white card-gold-top">
+                  <span class="card-tag tag-gold">5 Chức năng của Tiền tệ</span>
+                  <h3>Vật ngang giá chung</h3>
+                  <p>
+                    Tiền tệ thực hiện 5 chức năng: <strong>Thước đo giá trị</strong>, <strong>Phương tiện lưu thông</strong>, <strong>Phương tiện cất trữ</strong>, <strong>Phương tiện thanh toán</strong> và <strong>Tiền tệ thế giới</strong>.
+                  </p>
+                </div>
+              </div>
+
+              <div class="visual-frame" style="display:flex; flex-direction:column;">
+                <img src="./theory-emblem.jpg" alt="Minh họa lý luận kinh tế chính trị: sách Bộ Tư bản, bánh răng công nghiệp, cán cân giá trị và bông lúa vàng" style="flex:1; min-height:220px;" />
+                <div class="visual-caption">
+                  ★ Tri thức lý luận — Công nghiệp &amp; Nông nghiệp — Cán cân giá trị
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 11: POLITICAL ECONOMY - MARKET LAWS (NEW) -->
+          <section class="slide"
+            data-title="Phần II: Các quy luật kinh tế của thị trường"
+            data-kicker="Kinh tế chính trị Mác - Lênin"
+            data-notes="Làm rõ hệ thống các quy luật kinh tế cơ bản vận hành nền kinh tế hàng hóa và kinh tế thị trường.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần II • Kinh tế chính trị Mác - Lênin</span>
+              <span class="slide-index-badge">11 / 20</span>
+            </div>
+            <h2 class="slide-title">Các quy luật kinh tế của thị trường</h2>
+            <p class="slide-lead">
+              Kinh tế thị trường vận động tự điều tiết thông qua sự tương tác khách quan giữa bốn quy luật kinh tế chủ yếu.
+            </p>
+
+            <div class="grid-2">
+              <div class="card card-white card-accent-top">
+                <span class="card-tag tag-red">Quy luật cơ bản</span>
+                <h3>1. Quy luật Giá trị</h3>
+                <p>Sản xuất và trao đổi dựa trên hao phí lao động xã hội cần thiết. Giúp điều tiết sản xuất, kích thích cải tiến kỹ thuật và phân hóa người sản xuất.</p>
+              </div>
+
+              <div class="card card-white card-gold-top">
+                <span class="card-tag tag-gold">Cơ chế cân bằng</span>
+                <h3>2. Quy luật Cung – Cầu</h3>
+                <p>Điều tiết quan hệ giữa sản xuất và tiêu dùng, làm giá cả thị trường dao động xoay quanh giá trị hàng hóa.</p>
+              </div>
+
+              <div class="card card-white card-gold-top">
+                <span class="card-tag tag-gold">Động lực đổi mới</span>
+                <h3>3. Quy luật Cạnh tranh</h3>
+                <p>Cạnh tranh trong nội bộ ngành hình thành giá trị thị trường; cạnh tranh giữa các ngành phân bổ nguồn lực xã hội.</p>
+              </div>
+
+              <div class="card card-white card-accent-top">
+                <span class="card-tag tag-slate">Ổn định vĩ mô</span>
+                <h3>4. Quy luật Lưu thông tiền tệ</h3>
+                <p>Xác định lượng tiền cần thiết trong lưu thông tỷ lệ thuận với tổng giá cả hàng hóa và tỷ lệ nghịch với tốc độ chu chuyển tiền.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 12: POLITICAL ECONOMY - SURPLUS VALUE -->
+          <section class="slide"
+            data-title="Phần II: Học thuyết Giá trị thặng dư"
+            data-kicker="Kinh tế chính trị Mác - Lênin"
+            data-notes="Phát kiến vĩ đại thứ hai của Marx. Sử dụng 3 nút bấm để minh họa trực quan sự khác biệt giữa Giá trị thặng dư cơ bản, tuyệt đối và tương đối.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần II • Kinh tế chính trị Mác - Lênin</span>
+              <span class="slide-index-badge">12 / 20</span>
+            </div>
+            <h2 class="slide-title">Học thuyết Giá trị thặng dư (m)</h2>
+            <p class="slide-lead">
+              “Hòn đá tảng” trong học thuyết kinh tế của Marx, vạch rõ nguồn gốc thực sự của giá trị mới dôi ra trong sản xuất tư bản chủ nghĩa.
+            </p>
+
+            <div class="formula-banner">
+              <div>
+                <div style="font-size:12px; opacity:0.85; margin-bottom:2px;">Công thức chung của Tư bản</div>
+                <div class="formula-math">T — H — T'  (T' = T + Δt)</div>
+              </div>
+              <div>
+                <div style="font-size:12px; opacity:0.85; margin-bottom:2px;">Hàng hóa đặc biệt tạo ra Δt</div>
+                <div style="font-size:15px; font-weight:700; color:#FEF08A;">Hàng hóa Sức lao động</div>
+              </div>
+              <div>
+                <div style="font-size:12px; opacity:0.85; margin-bottom:2px;">Tỷ suất giá trị thặng dư</div>
+                <div class="formula-math">m' = (m / v) × 100%</div>
+              </div>
+            </div>
+
+            <div class="card card-white card-gold-top">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+                <h3 style="margin-bottom:0;">Minh họa phân chia Ngày lao động (8 giờ)</h3>
+                <div class="tabs-bar" style="margin-bottom:0;">
+                  <button class="tab-btn active" data-surplus="base">Cơ bản (4h / 4h)</button>
+                  <button class="tab-btn" data-surplus="absolute">Tuyệt đối (Kéo dài thành 10h)</button>
+                  <button class="tab-btn" data-surplus="relative">Tương đối (Tăng năng suất: 2.5h / 5.5h)</button>
+                </div>
+              </div>
+
+              <div class="workday-bar">
+                <div class="bar-necessary" id="barNecessary">Tất yếu: 4h (v)</div>
+                <div class="bar-surplus" id="barSurplus">Thặng dư: 4h (m) • m' = 100%</div>
+              </div>
+              <p id="surplusExplain" style="font-size:13.5px; color:var(--text-secondary);">
+                Người công nhân chỉ cần 4 giờ để tạo ra giá trị ngang bằng tiền lương (v), 4 giờ còn lại tạo ra giá trị thặng dư (m) cho nhà tư bản.
+              </p>
+            </div>
+          </section>
+
+          <!-- SLIDE 13: CAPITAL ACCUMULATION & SURPLUS FORMS (NEW) -->
+          <section class="slide"
+            data-title="Phần II: Tích lũy tư bản &amp; Hình thức biểu hiện"
+            data-kicker="Kinh tế chính trị Mác - Lênin"
+            data-notes="Giải thích quá trình tư bản hóa giá trị thặng dư (tích lũy tư bản) và cách giá trị thặng dư phân chia thành Lợi nhuận, Lợi tức và Địa tô.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần II • Kinh tế chính trị Mác - Lênin</span>
+              <span class="slide-index-badge">13 / 20</span>
+            </div>
+            <h2 class="slide-title">Tích lũy tư bản &amp; Hình thức biểu hiện của m</h2>
+            <p class="slide-lead">
+              Tái sản xuất mở rộng biến một phần giá trị thặng dư thành tư bản phụ thêm, đồng thời phân phối qua các lĩnh vực kinh tế.
+            </p>
+
+            <div class="grid-2">
+              <div class="card card-white card-accent-top">
+                <span class="card-tag tag-red">Quá trình mở rộng quy mô</span>
+                <h3>Tích tụ vs. Tập trung tư bản</h3>
+                <ul class="clean-list">
+                  <li><strong>Tích tụ tư bản:</strong> Tăng quy mô tư bản cá biệt bằng cách tư bản hóa giá trị thặng dư → Làm tăng cả tư bản xã hội.</li>
+                  <li><strong>Tập trung tư bản:</strong> Hợp nhất các tư bản cá biệt sẵn có (sáp nhập, cổ phần hóa) → Thúc đẩy hình thành doanh nghiệp lớn.</li>
+                </ul>
+              </div>
+
+              <div class="card card-white card-gold-top">
+                <span class="card-tag tag-gold">Phân phối giá trị thặng dư</span>
+                <h3>Lợi nhuận (p), Lợi tức (z) &amp; Địa tô (R)</h3>
+                <ul class="clean-list">
+                  <li><strong>Lợi nhuận (p):</strong> Hình thức biến tướng của giá trị thặng dư trên tổng tư bản ứng trước.</li>
+                  <li><strong>Lợi tức (z):</strong> Một phần lợi nhuận bình quân trả cho người sở hữu tư bản cho vay.</li>
+                  <li><strong>Địa tô (R):</strong> Phần giá trị thặng dư siêu ngạch nộp cho địa chủ sở hữu ruộng đất.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 14: MONOPOLY CAPITALISM - LENIN (NEW) -->
+          <section class="slide"
+            data-title="Phần II: Chủ nghĩa tư bản độc quyền (V.I. Lênin)"
+            data-kicker="Kinh tế chính trị Mác - Lênin"
+            data-notes="Đóng góp xuất sắc của V.I. Lênin khi tổng kết 5 đặc điểm kinh tế cơ bản của chủ nghĩa tư bản độc quyền cuối thế kỷ XIX đầu thế kỷ XX.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần II • Kinh tế chính trị Mác - Lênin</span>
+              <span class="slide-index-badge">14 / 20</span>
+            </div>
+            <h2 class="slide-title">Chủ nghĩa tư bản độc quyền (V.I. Lênin)</h2>
+            <p class="slide-lead">
+              Cạnh tranh tự do dẫn tới tích tụ, tập trung sản xuất cao độ, chuyển hóa thành 5 đặc điểm kinh tế cơ bản của chủ nghĩa tư bản độc quyền:
+            </p>
+
+            <div class="monopoly-grid">
+              <div class="monopoly-card">
+                <span class="card-tag tag-red">Đặc điểm 1</span>
+                <h3>Tổ chức độc quyền</h3>
+                <p>Cartel, Syndicate, Trust, Consortium chi phối các ngành sản xuất then chốt.</p>
+              </div>
+
+              <div class="monopoly-card">
+                <span class="card-tag tag-gold">Đặc điểm 2</span>
+                <h3>Tư bản tài chính</h3>
+                <p>Dung hợp giữa tư bản ngân hàng và tư bản công nghiệp, hình thành đầu sỏ tài chính.</p>
+              </div>
+
+              <div class="monopoly-card">
+                <span class="card-tag tag-red">Đặc điểm 3</span>
+                <h3>Xuất khẩu tư bản</h3>
+                <p>Đầu tư trực tiếp và gián tiếp ra nước ngoài để thu lợi nhuận độc quyền cao.</p>
+              </div>
+
+              <div class="monopoly-card">
+                <span class="card-tag tag-gold">Đặc điểm 4</span>
+                <h3>Phân chia thị trường</h3>
+                <p>Các tập đoàn xuyên quốc gia cạnh tranh, thỏa hiệp phân chia thị trường thế giới.</p>
+              </div>
+
+              <div class="monopoly-card">
+                <span class="card-tag tag-slate">Đặc điểm 5</span>
+                <h3>Phân chia lãnh thổ</h3>
+                <p>Các cường quốc tư bản tranh giành thuộc địa và phạm vi ảnh hưởng địa chính trị.</p>
+              </div>
+            </div>
+
+            <div class="source-strip">
+              <span class="source-strip-label">★ Phát triển hiện đại:</span>
+              <div class="source-chips">
+                <span class="chip">Độc quyền nhà nước: Nhà nước tư sản can thiệp điều tiết kinh tế</span>
+                <span class="chip">Tập đoàn đa quốc gia &amp; độc quyền công nghệ số</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 15: SCIENTIFIC SOCIALISM - WORKING CLASS MISSION (+ ILLUSTRATION) -->
+          <section class="slide"
+            data-title="Phần III: Sứ mệnh lịch sử của Giai cấp công nhân"
+            data-kicker="Chủ nghĩa xã hội khoa học"
+            data-notes="Làm rõ nội dung sứ mệnh lịch sử của giai cấp công nhân trên cả 3 mặt (kinh tế, chính trị - xã hội, văn hóa - tư tưởng) và khối liên minh công - nông - trí thức.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần III • Chủ nghĩa xã hội khoa học</span>
+              <span class="slide-index-badge">15 / 20</span>
+            </div>
+            <h2 class="slide-title">Sứ mệnh lịch sử của Giai cấp công nhân</h2>
+            <p class="slide-lead">
+              Giai cấp công nhân là lực lượng sản xuất hàng đầu của nền đại công nghiệp, giữ vai trò tiên phong giải phóng xã hội khỏi áp bức bóc lột.
+            </p>
+
+            <div class="split-media">
+              <div style="display:flex; flex-direction:column; gap:13px;">
+                <div class="card card-white card-accent-top">
+                  <span class="card-tag tag-red">Điều kiện khách quan</span>
+                  <h3>Địa vị kinh tế &amp; Đặc điểm chính trị - xã hội</h3>
+                  <ul class="clean-list">
+                    <li>Đại diện cho phương thức sản xuất tiên tiến, gắn liền với khoa học - công nghệ.</li>
+                    <li>Có tinh thần cách mạng triệt để, tính tổ chức kỷ luật cao và bản chất quốc tế.</li>
+                  </ul>
+                </div>
+
+                <div class="card card-white card-gold-top">
+                  <span class="card-tag tag-gold">Nhân tố chủ quan quyết định</span>
+                  <h3>Đảng Cộng sản &amp; Khối liên minh</h3>
+                  <ul class="clean-list">
+                    <li><strong>Đảng Cộng sản</strong> là đội tiên phong, bộ tham mưu chiến đấu của giai cấp công nhân.</li>
+                    <li>Xây dựng vững chắc <strong>liên minh Công – Nông – Trí thức</strong> làm nền tảng xã hội.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="visual-frame" style="display:flex; flex-direction:column;">
+                <img src="./socialism-solidarity.jpg" alt="Minh họa Chủ nghĩa xã hội khoa học: bồ câu hòa bình, bánh răng công nghiệp, bông lúa và biểu tượng khoa học trí thức" style="flex:1; min-height:220px;" />
+                <div class="visual-caption">
+                  ★ Liên minh Công – Nông – Trí thức vì Hòa bình &amp; Tiến bộ
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 16: SCIENTIFIC SOCIALISM - TRANSITION PERIOD & FEATURES -->
+          <section class="slide"
+            data-title="Phần III: Thời kỳ quá độ &amp; Đặc trưng CNXH"
+            data-kicker="Chủ nghĩa xã hội khoa học"
+            data-notes="Phân biệt hai hình thức quá độ (trực tiếp và gián tiếp) và 6 đặc trưng cơ bản của xã hội xã hội chủ nghĩa.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần III • Chủ nghĩa xã hội khoa học</span>
+              <span class="slide-index-badge">16 / 20</span>
+            </div>
+            <h2 class="slide-title">Thời kỳ quá độ &amp; Đặc trưng CNXH</h2>
+            <p class="slide-lead">
+              Thời kỳ quá độ là giai đoạn cải biến cách mạng sâu sắc, toàn diện và lâu dài từ xã hội cũ sang xã hội xã hội chủ nghĩa.
+            </p>
+
+            <div class="grid-2">
+              <div class="card card-white card-accent-top">
+                <span class="card-tag tag-red">Đặc điểm Thời kỳ quá độ</span>
+                <h3>Đan xen giữa cái cũ và cái mới</h3>
+                <ul class="clean-list">
+                  <li><strong>Kinh tế:</strong> Tồn tại nền kinh tế nhiều thành phần, vừa hợp tác vừa cạnh tranh.</li>
+                  <li><strong>Chính trị:</strong> Thiết lập và tăng cường chuyên chính vô sản, xây dựng quyền làm chủ của nhân dân.</li>
+                  <li><strong>Tư tưởng - Văn hóa:</strong> Đấu tranh xóa bỏ tàn dư cũ, xây dựng nền văn hóa mới tiên tiến.</li>
+                </ul>
+              </div>
+
+              <div class="card card-white card-gold-top">
+                <span class="card-tag tag-gold">Bản chất Xã hội mới</span>
+                <h3>Đặc trưng cơ bản của CNXH</h3>
+                <ul class="clean-list">
+                  <li>Giải phóng giai cấp, dân tộc, xã hội và con người, tạo điều kiện phát triển toàn diện.</li>
+                  <li>Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về TLSX chủ yếu.</li>
+                  <li>Do nhân dân lao động làm chủ; Nhà nước kiểu mới của dân, do dân, vì dân; bình đẳng, đoàn kết dân tộc.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 17: DEMOCRACY, STATE, NATION & RELIGION (NEW) -->
+          <section class="slide"
+            data-title="Phần III: Dân chủ, Nhà nước, Dân tộc &amp; Tôn giáo"
+            data-kicker="Chủ nghĩa xã hội khoa học"
+            data-notes="Trình bày bản chất dân chủ XHCN, Nhà nước pháp quyền XHCN cùng Cương lĩnh dân tộc của V.I. Lênin và nguyên tắc giải quyết vấn đề tôn giáo.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Phần III • Chủ nghĩa xã hội khoa học</span>
+              <span class="slide-index-badge">17 / 20</span>
+            </div>
+            <h2 class="slide-title">Dân chủ XHCN, Dân tộc &amp; Tôn giáo</h2>
+            <p class="slide-lead">
+              Xây dựng nền dân chủ rộng rãi nhất trong lịch sử đi đôi với giải quyết hài hòa vấn đề dân tộc và tín ngưỡng, tôn giáo.
+            </p>
+
+            <div class="grid-3">
+              <div class="card card-white card-accent-top">
+                <span class="card-tag tag-red">Quyền lực Nhân dân</span>
+                <h3>Dân chủ &amp; Nhà nước XHCN</h3>
+                <ul class="clean-list">
+                  <li>Dân chủ vừa là bản chất, vừa là mục tiêu và động lực phát triển.</li>
+                  <li>Nhà nước thực hiện dân chủ trực tiếp và dân chủ đại diện, bảo đảm quyền con người, quyền công dân.</li>
+                </ul>
+              </div>
+
+              <div class="card card-white card-gold-top">
+                <span class="card-tag tag-gold">Cương lĩnh Dân tộc (Lênin)</span>
+                <h3>3 Nguyên tắc cơ bản</h3>
+                <ul class="clean-list">
+                  <li>Các dân tộc hoàn toàn <strong>bình đẳng</strong>.</li>
+                  <li>Các dân tộc có quyền <strong>tự quyết</strong>.</li>
+                  <li><strong>Liên hiệp công nhân</strong> tất cả các dân tộc.</li>
+                </ul>
+              </div>
+
+              <div class="card card-white card-accent-top">
+                <span class="card-tag tag-slate">Quan điểm Tôn giáo</span>
+                <h3>Tự do Tín ngưỡng &amp; Đoàn kết</h3>
+                <ul class="clean-list">
+                  <li>Tôn trọng, bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng.</li>
+                  <li>Đoàn kết đồng bào có đạo và không có đạo, chống lợi dụng tôn giáo gây chia rẽ.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 18: VIETNAM APPLICATION PART 1 (1920-1986) (NEW) -->
+          <section class="slide"
+            data-title="Việt Nam: Độc lập dân tộc gắn liền CNXH (1920–1986)"
+            data-kicker="Liên hệ thực tiễn • Việt Nam"
+            data-notes="Làm rõ con đường lựa chọn tất yếu của dân tộc Việt Nam: từ bước ngoặt Nguyễn Ái Quốc 1920, thành lập Đảng 1930, Cách mạng Tháng Tám 1945 đến tư duy quá độ bỏ qua chế độ TBCN.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Liên hệ thực tiễn • Việt Nam XHCN</span>
+              <span class="slide-index-badge">18 / 20</span>
+            </div>
+            <h2 class="slide-title">Độc lập dân tộc gắn liền với CNXH</h2>
+            <p class="slide-lead">
+              Chủ tịch Hồ Chí Minh đã vận dụng sáng tạo Chủ nghĩa Mác - Lênin vào thực tiễn một nước thuộc địa nửa phong kiến.
+            </p>
+
+            <div class="grid-3">
+              <div class="card card-white card-accent-top">
+                <span class="card-tag tag-red">1920 – 1930 • Mở đường</span>
+                <h3>Tìm thấy ánh sáng chân lý</h3>
+                <ul class="clean-list">
+                  <li><strong>1920:</strong> Nguyễn Ái Quốc đọc Luận cương của Lênin về vấn đề dân tộc và thuộc địa.</li>
+                  <li><strong>1930:</strong> Thành lập Đảng CSVN — kết hợp Mác - Lênin với phong trào công nhân và phong trào yêu nước.</li>
+                </ul>
+              </div>
+
+              <div class="card card-white card-gold-top">
+                <span class="card-tag tag-gold">1945 – 1975 • Thắng lợi</span>
+                <h3>Giành &amp; Giữ nền Độc lập</h3>
+                <ul class="clean-list">
+                  <li>Cách mạng Tháng Tám 1945 khai sinh nước Việt Nam Dân chủ Cộng hòa.</li>
+                  <li>Hoàn thành giải phóng miền Nam, thống nhất đất nước (1975), cả nước đi lên CNXH.</li>
+                </ul>
+              </div>
+
+              <div class="card card-white card-accent-top">
+                <span class="card-tag tag-slate">Lý luận Quá độ ở Việt Nam</span>
+                <h3>Bỏ qua chế độ TBCN</h3>
+                <ul class="clean-list">
+                  <li>Bỏ qua việc xác lập vị trí thống trị của QHSX và KTTT tư bản chủ nghĩa.</li>
+                  <li>Nhưng <strong>tiếp thu, kế thừa</strong> thành tựu khoa học, công nghệ và quản trị hiện đại của nhân loại.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 19: VIETNAM APPLICATION PART 2 (DOI MOI 1986 - NOW) -->
+          <section class="slide"
+            data-title="Việt Nam: Công cuộc Đổi mới (1986 – Nay)"
+            data-kicker="Liên hệ thực tiễn • Việt Nam"
+            data-notes="Nhấn mạnh thành tựu gần 40 năm Đổi mới: kinh tế thị trường định hướng XHCN, Nhà nước pháp quyền XHCN, giữ vững bản sắc văn hóa và vai trò tiên phong của thế hệ trẻ.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Liên hệ thực tiễn • Việt Nam XHCN</span>
+              <span class="slide-index-badge">19 / 20</span>
+            </div>
+            <h2 class="slide-title">Công cuộc Đổi mới (1986 – Nay) &amp; Hội nhập</h2>
+            <p class="slide-lead">
+              Đại hội VI (1986) mở ra bước ngoặt đổi mới tư duy lý luận, đưa đất nước vươn lên mạnh mẽ với thế và lực mới.
+            </p>
+
+            <div class="split-media">
+              <div style="display:flex; flex-direction:column; gap:13px;">
+                <div class="card card-white card-accent-top">
+                  <span class="card-tag tag-red">3 Trụ cột Đổi mới</span>
+                  <h3>Kinh tế • Chính trị • Hội nhập</h3>
+                  <ul class="clean-list">
+                    <li>Phát triển <strong>kinh tế thị trường định hướng XHCN</strong> nhiều thành phần, giải phóng sức sản xuất.</li>
+                    <li>Xây dựng <strong>Nhà nước pháp quyền XHCN</strong> của dân, do dân, vì dân; chỉnh đốn Đảng trong sạch, vững mạnh.</li>
+                    <li>Chủ động hội nhập quốc tế toàn diện, là bạn, đối tác tin cậy của cộng đồng quốc tế.</li>
+                  </ul>
+                </div>
+
+                <div class="card card-white card-gold-top">
+                  <span class="card-tag tag-gold">8 Đặc trưng CNXH Việt Nam (Cương lĩnh 2011)</span>
+                  <h3>Mục tiêu phát triển</h3>
+                  <p>
+                    Xây dựng nước Việt Nam <strong>Dân giàu, nước mạnh, dân chủ, công bằng, văn minh</strong>; con người có cuộc sống ấm no, tự do, hạnh phúc.
+                  </p>
+                </div>
+              </div>
+
+              <div class="visual-frame" style="display:flex; flex-direction:column;">
+                <img src="./vietnam-development.jpg" alt="Minh họa Việt Nam đổi mới phát triển: nông nghiệp lúa nước, năng lượng sạch, đô thị hiện đại và dải lụa đỏ vàng" style="flex:1; min-height:220px;" />
+                <div class="visual-caption">
+                  ★ Việt Nam Đổi mới: Hiện đại hóa, phát triển xanh và hội nhập
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 20: CONCLUSION, MINI QUIZ & Q&A -->
+          <section class="slide"
+            data-title="Tổng kết, Trắc nghiệm nhanh &amp; Thảo luận"
+            data-kicker="Kết thúc chuyên đề"
+            data-notes="Tổng kết 3 thông điệp cốt lõi, sau đó chuyển sang tab Trắc nghiệm nhanh (3 câu) để tương tác cùng lớp học hoặc mở các câu hỏi thảo luận Q&A.">
+            <div class="slide-meta">
+              <span class="slide-kicker">Kết thúc chuyên đề</span>
+              <span class="slide-index-badge">20 / 20</span>
+            </div>
+            <h2 class="slide-title">Tổng kết, Trắc nghiệm &amp; Thảo luận</h2>
+            <p class="slide-lead">
+              Chủ nghĩa Mác - Lênin là học thuyết mở, gắn chặt lý luận với thực tiễn phát triển không ngừng của nhân loại và dân tộc.
+            </p>
+
+            <div class="tabs-bar" role="tablist">
+              <button class="tab-btn active" data-tab="end-summary">1. Thông điệp &amp; Câu hỏi Q&amp;A</button>
+              <button class="tab-btn" data-tab="end-quiz">2. Trắc nghiệm ôn tập nhanh (3 câu)</button>
+            </div>
+
+            <div class="tab-panel active" id="end-summary">
+              <div class="grid-2" style="align-items: start;">
+                <div class="card card-white card-accent-top">
+                  <span class="card-tag tag-red">3 Giá trị bền vững</span>
+                  <h3>Tư duy của thế hệ mới</h3>
+                  <ul class="clean-list">
+                    <li><strong>Khoa học:</strong> Nhìn nhận thực tế khách quan, tôn trọng quy luật phát triển.</li>
+                    <li><strong>Cách mạng:</strong> Tư duy biện chứng, dám đổi mới sáng tạo, nói đi đôi với làm.</li>
+                    <li><strong>Nhân văn:</strong> Phụng sự Tổ quốc, phục vụ nhân dân, giải phóng tiềm năng con người.</li>
+                  </ul>
+                  <div style="margin-top: 14px;">
+                    <button class="btn-primary" data-goto="0">★ Trình chiếu lại từ đầu</button>
+                  </div>
+                </div>
+
+                <div class="qa-list">
+                  <div class="qa-item">
+                    <button class="qa-trigger">
+                      <span>1. Tại sao Chủ nghĩa Mác - Lênin vẫn còn giá trị trong kỷ nguyên AI &amp; kinh tế số?</span>
+                      <svg class="qa-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="qa-answer">
+                      Phép biện chứng giúp phân tích sự chuyển hóa nhanh của công nghệ; quy luật LLSX–QHSX giải thích nhu cầu thay đổi thể chế quản trị số và phân phối công bằng giá trị tri thức.
+                    </div>
+                  </div>
+
+                  <div class="qa-item">
+                    <button class="qa-trigger">
+                      <span>2. Kinh tế thị trường định hướng XHCN có mâu thuẫn với học thuyết Mác không?</span>
+                      <svg class="qa-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="qa-answer">
+                      Không. Kinh tế thị trường là thành tựu văn minh nhân loại để phân bổ nguồn lực; "định hướng XHCN" điều tiết vĩ mô gắn tăng trưởng với công bằng xã hội.
+                    </div>
+                  </div>
+
+                  <div class="qa-item">
+                    <button class="qa-trigger">
+                      <span>3. Sinh viên vận dụng quy luật Lượng – Chất vào học tập ra sao?</span>
+                      <svg class="qa-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="qa-answer">
+                      Kiên trì tích lũy tri thức, ngoại ngữ và kỹ năng hằng ngày (lượng) để tạo bước nhảy vững chắc về năng lực chuyên môn và cơ hội nghề nghiệp (chất).
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="end-quiz">
+              <div class="quiz-box">
+                <div class="quiz-q" data-answer-note="Đáp án đúng là A: Triết học, Kinh tế chính trị học và Chủ nghĩa xã hội khoa học.">
+                  <div class="quiz-q-title">Câu 1: Ba bộ phận cấu thành Chủ nghĩa Mác - Lênin gồm những gì?</div>
+                  <div class="quiz-opts">
+                    <button class="quiz-opt" data-correct="true" data-explain="Ba bộ phận thống nhất hữu cơ trong hệ thống lý luận.">A. Triết học, KTCT học, CNXH khoa học</button>
+                    <button class="quiz-opt" data-correct="false">B. Triết học cổ điển, Sử học, Pháp quyền</button>
+                  </div>
+                  <div class="quiz-feedback"></div>
+                </div>
+
+                <div class="quiz-q" data-answer-note="Đáp án đúng là B: Quy luật thống nhất và đấu tranh giữa các mặt đối lập (Mâu thuẫn).">
+                  <div class="quiz-q-title">Câu 2: Quy luật nào được coi là “hạt nhân” của Phép biện chứng duy vật?</div>
+                  <div class="quiz-opts">
+                    <button class="quiz-opt" data-correct="false">A. Quy luật Lượng – Chất</button>
+                    <button class="quiz-opt" data-correct="true" data-explain="Chỉ ra nguồn gốc, động lực tự thân của mọi sự phát triển.">B. Quy luật Mâu thuẫn</button>
+                  </div>
+                  <div class="quiz-feedback"></div>
+                </div>
+
+                <div class="quiz-q" data-answer-note="Đáp án đúng là A: Hàng hóa Sức lao động có khả năng tạo ra giá trị mới lớn hơn giá trị bản thân nó.">
+                  <div class="quiz-q-title">Câu 3: Hàng hóa đặc biệt nào là nguồn gốc trực tiếp tạo ra Giá trị thặng dư (m)?</div>
+                  <div class="quiz-opts">
+                    <button class="quiz-opt" data-correct="true" data-explain="Là chìa khóa giải quyết mâu thuẫn công thức chung của tư bản.">A. Hàng hóa Sức lao động</button>
+                    <button class="quiz-opt" data-correct="false">B. Máy móc và nguyên vật liệu</button>
+                  </div>
+                  <div class="quiz-feedback"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <footer class="bottom-bar">
+      <div class="slide-dots" id="slideDots" aria-label="Chọn nhanh slide"></div>
+
+      <div class="nav-controls">
+        <button class="nav-btn" id="prevBtn" aria-label="Slide trước">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+          Trước
+        </button>
+
+        <span class="slide-counter" id="slideCounter">01 / 20</span>
+
+        <button class="nav-btn primary" id="nextBtn" aria-label="Slide tiếp theo">
+          Tiếp
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Speaker Notes Drawer -->
+  <aside class="notes-drawer" id="notesDrawer" aria-label="Ghi chú diễn giả">
+    <div class="notes-header">
+      <span>★ Ghi chú diễn giả — <span id="notesSlideLabel">Slide 01</span></span>
+      <button class="icon-btn" id="closeNotesBtn" style="padding:3px 8px;">Đóng</button>
+    </div>
+    <div class="notes-body" id="notesBody"></div>
+  </aside>
+
+  <!-- Overview Grid Modal -->
+  <div class="overview-modal" id="overviewModal" role="dialog" aria-modal="true" aria-label="Mục lục tất cả slide">
+    <div class="overview-panel">
+      <div class="overview-header">
+        <h2>★ Mục lục toàn bộ bài thuyết trình (20 slides)</h2>
+        <button class="icon-btn" id="closeOverviewBtn">Đóng (Esc)</button>
+      </div>
+      <div class="overview-grid" id="overviewGrid"></div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <div class="lightbox-panel">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-footer">
+        <span id="lightboxCaption"></span>
+        <button class="icon-btn" id="closeLightboxBtn" style="padding:4px 10px;">Đóng (Esc)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
